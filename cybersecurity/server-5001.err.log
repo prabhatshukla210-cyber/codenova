@@ -1,0 +1,19 @@
+ * Tip: There are .env files present. Install python-dotenv to use them.
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [10/Apr/2026 06:49:58] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:50:19] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "GET /app HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "GET /app HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "POST /analyze HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 06:51:00] "POST /analyze HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 07:36:31] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [10/Apr/2026 08:00:23] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 08:04:41] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 08:04:43] "POST /analyze HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 08:50:30] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [10/Apr/2026 08:50:30] "POST /login HTTP/1.1" 200 -
